@@ -2,7 +2,7 @@
   "id": "frpg1e-q1",
   "title": "Q1 Queen of the Demonweb Pits for 1e FRPG",
   "description": "Dungeon Module Q1 Queen of the Demonweb Pits for 1E Fantasy RPG, restated in plain words: eight color map scenes (the four levels of the Demonweb and Lolth's spider ship, decks A to G) with traced fog walls, ship walls and doors and a pin on every keyed room, door and world; journals for the start in the Great Fane, the platinum Egg and its keys, every spell and magic item change in the Abyss, the twelve rooms of Web levels 1-3, the eight alternate worlds and the gate of level 4, all 38 rooms of the spider ship, the suggested extra rooms and the new creatures; 62 monsters and characters including Lolth; the module's unique items; and 25 roll tables. Imports into the world on first load.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "compatibility": { "minimum": "14", "verified": "14" },
   "authors": [ { "name": "Jeremy Clifford" } ],
   "relationships": {
@@ -15,5 +15,5 @@
   "library": false,
   "url": "https://github.com/gmjeremynow/frpg1e-q1",
   "manifest": "https://github.com/gmjeremynow/frpg1e-q1/releases/latest/download/module.json",
-  "download": "https://github.com/gmjeremynow/frpg1e-q1/releases/download/v0.1.0/frpg1e-q1.zip"
+  "download": "https://github.com/gmjeremynow/frpg1e-q1/releases/download/v0.1.1/frpg1e-q1.zip"
 }

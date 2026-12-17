@@ -63,18 +63,27 @@ def W(**k): return {"light": 20, "move": 20, "sight": 20, "sound": 20, "dir": 0,
 KIND = {"door": dict(door=1), "secret": dict(door=2), "locked": dict(door=1, ds=2), "bars": dict(light=0, sight=0, sound=0)}
 out, report = [], []
 os.makedirs(f"{ROOT}/maps", exist_ok=True)
+FULL = {"shipcd": "/mnt/user-data/uploads/Downloads/Spider Ship_Deck C&D.jpg", "shipe": "/mnt/user-data/uploads/Downloads/Spider Ship_Deck E.jpg",
+        "shipfg": "/mnt/user-data/uploads/Downloads/Spider Ship_Deck F&G.jpg"}
+FULLGRID = {"shipcd": 300, "shipe": 300, "shipfg": 300}
 for key, name, folder in SCENES:
-    im = cv2.imread(f"{mapdir}/{key}.jpg"); H, Wd = im.shape[:2]
+    im = cv2.imread(f"{mapdir}/{key}.jpg"); h0, w0 = im.shape[:2]
+    sx = sy = 1.0
+    if key in FULL and os.path.exists(FULL[key]):
+        im = cv2.imread(FULL[key]); sx, sy = im.shape[1] / w0, im.shape[0] / h0
+        GRID[key] = FULLGRID[key]
+    H, Wd = im.shape[:2]
     if images and not os.path.exists(f"{ROOT}/maps/{key}.webp"): cv2.imwrite(f"{ROOT}/maps/{key}.webp", im, [cv2.IMWRITE_WEBP_QUALITY, 82])
-    w = json.load(open(f"{walldir}/walls_{key}.json")); assert (w["w"], w["h"]) == (Wd, H), key
-    walls = [W(_id=uid("wall", key, str(i)), c=[round(v) for v in s[:4]]) for i, s in enumerate(w["walls"])]
-    for i, d in enumerate(w["doors"]): walls.append(W(_id=uid("door", key, str(i)), c=[round(v) for v in d["c"]], **KIND[d["kind"]]))
+    w = json.load(open(f"{walldir}/walls_{key}.json")); assert (w["w"], w["h"]) == (w0, h0), key
+    S4 = lambda c: [round(c[0] * sx), round(c[1] * sy), round(c[2] * sx), round(c[3] * sy)]
+    walls = [W(_id=uid("wall", key, str(i)), c=S4(s[:4])) for i, s in enumerate(w["walls"])]
+    for i, d in enumerate(w["doors"]): walls.append(W(_id=uid("door", key, str(i)), c=S4(d["c"]), **KIND[d["kind"]]))
     notes = []
     for i, (label, x, y, ref) in enumerate(PINS[key]):
         jid, pid, title = pages[ref]
         text = LABEL.get(label) or (title if label == "About" else label)
-        big = key.startswith("web")
-        notes.append({"_id": uid("note", key, str(i), label), "entryId": jid, "pageId": pid, "x": x, "y": y, "text": text,
+        big = key.startswith("web") or key in FULL
+        notes.append({"_id": uid("note", key, str(i), label), "entryId": jid, "pageId": pid, "x": round(x * sx), "y": round(y * sy), "text": text,
                       "fontSize": 96 if big else 32, "iconSize": 200 if big else 64, "texture": {"src": "icons/svg/book.svg", "tint": "#ffb000"}, "textAnchor": 1, "global": False})
     report.append(f"{key}: {len(w['walls'])} walls, {len(w['doors'])} doors, {len(notes)} pins, grid {GRID[key]}")
     lid = uid("level", key)
