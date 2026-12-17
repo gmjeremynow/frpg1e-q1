@@ -63,9 +63,9 @@ def W(**k): return {"light": 20, "move": 20, "sight": 20, "sound": 20, "dir": 0,
 KIND = {"door": dict(door=1), "secret": dict(door=2), "locked": dict(door=1, ds=2), "bars": dict(light=0, sight=0, sound=0)}
 out, report = [], []
 os.makedirs(f"{ROOT}/maps", exist_ok=True)
-FULL = {"shipcd": "/mnt/user-data/uploads/Downloads/Spider Ship_Deck C&D.jpg", "shipe": "/mnt/user-data/uploads/Downloads/Spider Ship_Deck E.jpg",
+FULL = {"shipab": "/mnt/user-data/uploads/Downloads/Spider Ship_Deck A&B.jpg", "shipcd": "/mnt/user-data/uploads/Downloads/Spider Ship_Deck C&D.jpg", "shipe": "/mnt/user-data/uploads/Downloads/Spider Ship_Deck E.jpg",
         "shipfg": "/mnt/user-data/uploads/Downloads/Spider Ship_Deck F&G.jpg"}
-FULLGRID = {"shipcd": 300, "shipe": 300, "shipfg": 300}
+FULLGRID = {"shipab": 300, "shipcd": 300, "shipe": 300, "shipfg": 300}
 for key, name, folder in SCENES:
     im = cv2.imread(f"{mapdir}/{key}.jpg"); h0, w0 = im.shape[:2]
     sx = sy = 1.0

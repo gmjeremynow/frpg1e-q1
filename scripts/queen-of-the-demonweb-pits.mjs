@@ -3,7 +3,7 @@
  * Documents keep fixed ids so journal links and scene pins work; re-importing replaces them.
  */
 const MID = "frpg1e-q1";
-const DATA_VERSION = "2";
+const DATA_VERSION = "3";
 const ROOT = "Queen of the Demonweb Pits";
 
 async function json(f) { return (await fetch(`modules/${MID}/data/${f}`)).json(); }
