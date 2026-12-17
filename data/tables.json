@@ -1,0 +1,2629 @@
+[
+{
+"_id": "yaxOHlqYHa7Hq8aa",
+"name": "Web Level 1 Wandering Monsters",
+"formula": "1d4",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Check every 3 turns (1 in 6), and again when passing under an overpass (use that overpass&#x27;s level). Monsters at an overpass float silently down from above.</p>",
+"results": [
+{
+"_id": "4tPF0pyimL1tbiK2",
+"type": "text",
+"text": "1-4 large pedipalpi",
+"description": "1-4 large pedipalpi",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "jM8HbHPgrFJesncQ",
+"type": "text",
+"text": "1-4 large scorpions",
+"description": "1-4 large scorpions",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "wtOSV640pag78hD9",
+"type": "text",
+"text": "1-4 large solifugids",
+"description": "1-4 large solifugids",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "swAu1lW96AZEU75t",
+"type": "text",
+"text": "2-20 large spiders",
+"description": "2-20 large spiders",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "oBlzO6D5sWC2tCTa",
+"name": "Web Level 2 Wandering Monsters",
+"formula": "1d10",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Check every 3 turns (1 in 6), and again when passing under an overpass.</p>",
+"results": [
+{
+"_id": "juKzqjHrlV6vCox6",
+"type": "text",
+"text": "1-2 driders",
+"description": "1-2 driders",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "fJTQwHP2Kly9cjJr",
+"type": "text",
+"text": "1-4 huge pedipalpi",
+"description": "1-4 huge pedipalpi",
+"range": [
+2,
+3
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Zu1WhKcOIOE03ZXT",
+"type": "text",
+"text": "1-4 huge scorpions",
+"description": "1-4 huge scorpions",
+"range": [
+4,
+5
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "41mcGK0YJb0ssZf4",
+"type": "text",
+"text": "1-4 huge solifugids",
+"description": "1-4 huge solifugids",
+"range": [
+6,
+8
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "TmL8Eu4FDoSw3Efh",
+"type": "text",
+"text": "1-12 huge spiders",
+"description": "1-12 huge spiders",
+"range": [
+9,
+10
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "q6HbbhkCJnKvPFng",
+"name": "Web Level 3 Wandering Monsters",
+"formula": "1d10",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Check every 3 turns (1 in 6), and again when passing under an overpass. No wandering monsters on level 4.</p>",
+"results": [
+{
+"_id": "njdYVp8HyD0JD2wb",
+"type": "text",
+"text": "1-4 driders",
+"description": "1-4 driders",
+"range": [
+1,
+2
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "MWS6h7CeUMaXiH5M",
+"type": "text",
+"text": "1-2 giant pedipalpi",
+"description": "1-2 giant pedipalpi",
+"range": [
+3,
+4
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "oLsnfVS27ONtqlpx",
+"type": "text",
+"text": "1-4 giant scorpions",
+"description": "1-4 giant scorpions",
+"range": [
+5,
+6
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ZzMw67KvnvDIrTBs",
+"type": "text",
+"text": "1-2 giant solifugids",
+"description": "1-2 giant solifugids",
+"range": [
+7,
+8
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "KrEXCP4kbwaJlkEx",
+"type": "text",
+"text": "1-8 giant spiders",
+"description": "1-8 giant spiders",
+"range": [
+9,
+10
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "gDXyIF5Z1nhANoF9",
+"name": "Chaotic Evil Monsters (Reincarnation)",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>New form for reincarnation in the Abyss, and for shape change&#x27;s 50% chaotic result. The old personality fades into the monster&#x27;s.</p>",
+"results": [
+{
+"_id": "FWTzWuDMOadlxlnU",
+"type": "text",
+"text": "Bugbear",
+"description": "Bugbear",
+"range": [
+1,
+6
+],
+"weight": 6,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "jIlCMLfccJomp6uI",
+"type": "text",
+"text": "Chimera",
+"description": "Chimera",
+"range": [
+7,
+10
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "kMMfe8B8BJhLiZR9",
+"type": "text",
+"text": "Gargoyle",
+"description": "Gargoyle",
+"range": [
+11,
+16
+],
+"weight": 6,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ALx5WNRKvsLFDo2B",
+"type": "text",
+"text": "Giant, frost",
+"description": "Giant, frost",
+"range": [
+17,
+20
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "PTQ5rO2JrRmRBSbt",
+"type": "text",
+"text": "Giant, hill",
+"description": "Giant, hill",
+"range": [
+21,
+24
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "glrN1Rsquv73yu7T",
+"type": "text",
+"text": "Gnoll",
+"description": "Gnoll",
+"range": [
+25,
+28
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "fUPsglYgn8Oubig2",
+"type": "text",
+"text": "Hieracosphinx",
+"description": "Hieracosphinx",
+"range": [
+29,
+32
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "wHX3b693R7fd8W1l",
+"type": "text",
+"text": "Intellect devourer",
+"description": "Intellect devourer",
+"range": [
+33,
+34
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "QV5pSG3wQ0AOVCU2",
+"type": "text",
+"text": "Ixitxachitl",
+"description": "Ixitxachitl",
+"range": [
+35,
+36
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "7mtOgTwaOKXINHek",
+"type": "text",
+"text": "Jackalwere",
+"description": "Jackalwere",
+"range": [
+37,
+40
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "EBprixPq6scoUjAW",
+"type": "text",
+"text": "Lamia",
+"description": "Lamia",
+"range": [
+41,
+44
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "UtkBsMyRgciHGphU",
+"type": "text",
+"text": "Leucrotta",
+"description": "Leucrotta",
+"range": [
+45,
+48
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "BgroVrWSUwQlWQ90",
+"type": "text",
+"text": "Minotaur",
+"description": "Minotaur",
+"range": [
+49,
+52
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "3EOrQb8O2uMhLnfU",
+"type": "text",
+"text": "Ogre",
+"description": "Ogre",
+"range": [
+53,
+56
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Lvy1ANN4BOHhzojM",
+"type": "text",
+"text": "Peryton",
+"description": "Peryton",
+"range": [
+57,
+60
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "QssmgHCFOkkAmEzg",
+"type": "text",
+"text": "Quasit",
+"description": "Quasit",
+"range": [
+61,
+66
+],
+"weight": 6,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "YNTrphbtOkyTMYBe",
+"type": "text",
+"text": "Roper",
+"description": "Roper",
+"range": [
+67,
+70
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "VrlIGpg5cPuZddSR",
+"type": "text",
+"text": "Salamander",
+"description": "Salamander",
+"range": [
+71,
+72
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "dkX3IlvBomEJn0SU",
+"type": "text",
+"text": "Spider, giant",
+"description": "Spider, giant",
+"range": [
+73,
+78
+],
+"weight": 6,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Lqrmfh2qCWUugsEO",
+"type": "text",
+"text": "Spirit naga",
+"description": "Spirit naga",
+"range": [
+79,
+80
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "tsFAWOKEwv0IRguy",
+"type": "text",
+"text": "Troglodyte",
+"description": "Troglodyte",
+"range": [
+81,
+84
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "AyLyHIOxlAerxSaF",
+"type": "text",
+"text": "Troll",
+"description": "Troll",
+"range": [
+85,
+88
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "rHVGJQAvzZsx9C6q",
+"type": "text",
+"text": "Umber hulk",
+"description": "Umber hulk",
+"range": [
+89,
+92
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "99KlPUbGOdLJbMV1",
+"type": "text",
+"text": "Water weird",
+"description": "Water weird",
+"range": [
+93,
+94
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "fvk7e5v54keNJV0D",
+"type": "text",
+"text": "Werewolf",
+"description": "Werewolf",
+"range": [
+95,
+98
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "hZhEKr7mLIxjVkfx",
+"type": "text",
+"text": "Will-o-wisp",
+"description": "Will-o-wisp",
+"range": [
+99,
+100
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "8eS0HaFz1c2co1B0",
+"name": "Bad Regeneration: Arm",
+"formula": "1d4",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>80% chance a regrown arm comes out wrong in the Abyss.</p>",
+"results": [
+{
+"_id": "Jb0j0FU8zoMtTvv7",
+"type": "text",
+"text": "Animal-like (furry and clawed)",
+"description": "Animal-like (furry and clawed)",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "cqwrnw07bV9fGDRg",
+"type": "text",
+"text": "Insect-like",
+"description": "Insect-like",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "7yaZ9rsStdtKDlS3",
+"type": "text",
+"text": "Tentacle",
+"description": "Tentacle",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "TO6JdihrEPTwXbAJ",
+"type": "text",
+"text": "Head and body of a poisonous snake (hostile to the party 50% of the time)",
+"description": "Head and body of a poisonous snake (hostile to the party 50% of the time)",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "LXSUbfYk29nssY3D",
+"name": "Bad Regeneration: Leg",
+"formula": "1d8",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>80% chance a regrown leg comes out wrong in the Abyss.</p>",
+"results": [
+{
+"_id": "hg4zKV9bMHwM5lU6",
+"type": "text",
+"text": "Clawed",
+"description": "Clawed",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "IPluSOgCMRbfoiyN",
+"type": "text",
+"text": "Hooved",
+"description": "Hooved",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "UVfmODtoQaWmQTWd",
+"type": "text",
+"text": "Insect-like",
+"description": "Insect-like",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "IoDLfoYDrPuC56cF",
+"type": "text",
+"text": "Snake-like (cannot walk on it)",
+"description": "Snake-like (cannot walk on it)",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "bksj4Ciw32rkqm5X",
+"type": "text",
+"text": "Bird-like",
+"description": "Bird-like",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "3bVvRsesHtQeMklL",
+"type": "text",
+"text": "Webbed",
+"description": "Webbed",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ckFddL0O6897G8cq",
+"type": "text",
+"text": "Taloned",
+"description": "Taloned",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "hv4T89XpHSwr8AN0",
+"type": "text",
+"text": "Suckered (movement -3&quot;)",
+"description": "Suckered (movement -3&quot;)",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "WieXoyvSwTdgC8sS",
+"name": "Bad Regeneration: Head",
+"formula": "1d6",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>80% chance a regrown head comes out wrong in the Abyss. Faceless in particular kills the character eventually unless corrected.</p>",
+"results": [
+{
+"_id": "CfQ24DEqlf58vGxe",
+"type": "text",
+"text": "Skeletal",
+"description": "Skeletal",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "FJpVlBiXPm4Hq1Sh",
+"type": "text",
+"text": "Frog-like",
+"description": "Frog-like",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "maCU4Pxji72cbice",
+"type": "text",
+"text": "Insect-like",
+"description": "Insect-like",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Pz8OnAf7VThk5sUY",
+"type": "text",
+"text": "Faceless",
+"description": "Faceless",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "3tuYqi0ud0cbdvsW",
+"type": "text",
+"text": "Rat-like",
+"description": "Rat-like",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "R590bFETPU7ebXlx",
+"type": "text",
+"text": "Bird-like",
+"description": "Bird-like",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "blrAQTwARlCV76Px",
+"name": "Cacodemon Summoned Aid",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>A demon conjured by cacodemon in the Abyss calls help against the conjurer (50%; +10% for type V, +20% for type VI or better).</p>",
+"results": [
+{
+"_id": "gowlvduj29b72TZB",
+"type": "text",
+"text": "Three type I demons",
+"description": "Three type I demons",
+"range": [
+1,
+70
+],
+"weight": 70,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "hbqPIqqfsOyanl0i",
+"type": "text",
+"text": "Two type II demons",
+"description": "Two type II demons",
+"range": [
+71,
+90
+],
+"weight": 20,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "i61Lg9HD1jri4109",
+"type": "text",
+"text": "One type III demon",
+"description": "One type III demon",
+"range": [
+91,
+100
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "e332EkHkTdk2B7jg",
+"name": "Burial Chamber Coins",
+"formula": "1d10",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Room 11: 10-60 coins and 1-4 gems (d10 x 100 gp) a turn before the ghouls attack; no more than 10,000 coins and 20 gems.</p>",
+"results": [
+{
+"_id": "6BeLuWR4Wbqf3pHT",
+"type": "text",
+"text": "Copper",
+"description": "Copper",
+"range": [
+1,
+3
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "w657hCz3EkTugT4r",
+"type": "text",
+"text": "Silver",
+"description": "Silver",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "KkWt19TgBEvlkAFk",
+"type": "text",
+"text": "Electrum",
+"description": "Electrum",
+"range": [
+5,
+6
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "F4Zgnvj8LHMY9lHD",
+"type": "text",
+"text": "Gold",
+"description": "Gold",
+"range": [
+7,
+8
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Idv7AnmAaivT0LMQ",
+"type": "text",
+"text": "Platinum",
+"description": "Platinum",
+"range": [
+9,
+10
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "mydL5RLQScE7tS0N",
+"name": "Burial Chamber Magic",
+"formula": "1d4",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Room 11: 40% a turn of searching; re-roll items already found. Only these 4 exist.</p>",
+"results": [
+{
+"_id": "VxMycJze5iosk89r",
+"type": "text",
+"text": "Scroll of protection from lycanthropes",
+"description": "Scroll of protection from lycanthropes",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "CdyYjIZpQt0zjpnV",
+"type": "text",
+"text": "Potion of undead control",
+"description": "Potion of undead control",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "QTPCTAKmWhEA2FjL",
+"type": "text",
+"text": "Sword +1, +2 vs. magic-users and enchanted monsters (no alignment)",
+"description": "Sword +1, +2 vs. magic-users and enchanted monsters (no alignment)",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "tdeHNQVrBMJPU3Rd",
+"type": "text",
+"text": "Scroll of 6 spells: Leomund&#x27;s trap, Otto&#x27;s irresistible dance, push, fear, ESP, burning hands",
+"description": "Scroll of 6 spells: Leomund&#x27;s trap, Otto&#x27;s irresistible dance, push, fear, ESP, burning hands",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "hEyGzxxfrVswjFap",
+"name": "Lolth's Forest (Door A)",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Intruders are attacked before leaving the forest; 1 in 4 each further turn in it.</p>",
+"results": [
+{
+"_id": "czMMDB0aGcOBWCMk",
+"type": "text",
+"text": "3-30 bugbears",
+"description": "3-30 bugbears",
+"range": [
+1,
+20
+],
+"weight": 20,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "YzbnDDyFXZ9sztq8",
+"type": "text",
+"text": "4-16 gargoyles",
+"description": "4-16 gargoyles",
+"range": [
+21,
+40
+],
+"weight": 20,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "syghqWK2xegPGrIb",
+"type": "text",
+"text": "10-60 gnolls",
+"description": "10-60 gnolls",
+"range": [
+41,
+70
+],
+"weight": 30,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Qzt388hEwnxTogOn",
+"type": "text",
+"text": "4-9 minotaurs",
+"description": "4-9 minotaurs",
+"range": [
+71,
+95
+],
+"weight": 25,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "rd0Y1QhfS6RyZDd1",
+"type": "text",
+"text": "2-20 ogres",
+"description": "2-20 ogres",
+"range": [
+96,
+100
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "VRyoHuG5v2QD7o3p",
+"name": "Kingdom of Caer Sidi (Door A)",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Automatic encounter 1-4 turns after leaving the forest, then 1 in 6 every 2 turns. See the door A page for each entry.</p>",
+"results": [
+{
+"_id": "k2Oe4xjVEKauB0pB",
+"type": "text",
+"text": "Scouting party",
+"description": "Scouting party",
+"range": [
+1,
+50
+],
+"weight": 50,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "y253Oj51h0J4jiyZ",
+"type": "text",
+"text": "Aerial patrol",
+"description": "Aerial patrol",
+"range": [
+51,
+60
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "04OVymPuKB7MkeuH",
+"type": "text",
+"text": "1-3 knights",
+"description": "1-3 knights",
+"range": [
+61,
+80
+],
+"weight": 20,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "jOyxCe7LBiZZE65d",
+"type": "text",
+"text": "1-4 unicorns",
+"description": "1-4 unicorns",
+"range": [
+81,
+85
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "3A2w0yzPgodgW7s8",
+"type": "text",
+"text": "1-3 manticores",
+"description": "1-3 manticores",
+"range": [
+86,
+90
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "dGA7manbi9Z5vdUV",
+"type": "text",
+"text": "1-6 gardeners",
+"description": "1-6 gardeners",
+"range": [
+91,
+95
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ruwrg4zvQyy0dU5q",
+"type": "text",
+"text": "Hunting party",
+"description": "Hunting party",
+"range": [
+96,
+100
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "Un2fz6bn93BvT6Ep",
+"name": "Frozen Lands (Door B)",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>On the path: check every 3 hours, 1 in 6.</p>",
+"results": [
+{
+"_id": "stqE4c1AaI7DlbGl",
+"type": "text",
+"text": "6-15 bugbears",
+"description": "6-15 bugbears",
+"range": [
+1,
+15
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "hfH2H8frH1bFhgBx",
+"type": "text",
+"text": "1-3 white dragons",
+"description": "1-3 white dragons",
+"range": [
+16,
+18
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "YplyNm9xpBRecXDk",
+"type": "text",
+"text": "1-4 ettins",
+"description": "1-4 ettins",
+"range": [
+19,
+25
+],
+"weight": 7,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "kRQeGNx7Rw9uhvTP",
+"type": "text",
+"text": "2-16 winter wolves",
+"description": "2-16 winter wolves",
+"range": [
+26,
+35
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "0AltO91hndcWYMTD",
+"type": "text",
+"text": "1-4 frost giants",
+"description": "1-4 frost giants",
+"range": [
+36,
+50
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "jK3v1HVqBoGkKkD1",
+"type": "text",
+"text": "1-6 yetis",
+"description": "1-6 yetis",
+"range": [
+51,
+65
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "OqyyIMCmUnjhUw0o",
+"type": "text",
+"text": "6-13 gnolls",
+"description": "6-13 gnolls",
+"range": [
+66,
+75
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "3gzj09ppLxwD14vZ",
+"type": "text",
+"text": "1-6 wolfweres",
+"description": "1-6 wolfweres",
+"range": [
+76,
+80
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "KbgUMQkFEyyDY4Vd",
+"type": "text",
+"text": "6-9 ogres",
+"description": "6-9 ogres",
+"range": [
+81,
+95
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "MPlSoz5pZnQUItEM",
+"type": "text",
+"text": "1 remorhaz",
+"description": "1 remorhaz",
+"range": [
+96,
+100
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "nXvMYdXribFyqnC1",
+"name": "Great Ocean: On Shore (Door C)",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>On shore: every 6 turns, 1 in 6.</p>",
+"results": [
+{
+"_id": "LGrnotciTfIZoBhs",
+"type": "text",
+"text": "10-120 headhunters (chaotic evil tribesmen)",
+"description": "10-120 headhunters (chaotic evil tribesmen)",
+"range": [
+1,
+50
+],
+"weight": 50,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "zCr9L56fk44SOh7N",
+"type": "text",
+"text": "Trading fleet: 6-9 catamarans, 20 chaotic good pirates each",
+"description": "Trading fleet: 6-9 catamarans, 20 chaotic good pirates each",
+"range": [
+51,
+75
+],
+"weight": 25,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "JzbWUFzMqvckVJGD",
+"type": "text",
+"text": "1-6 warthogs",
+"description": "1-6 warthogs",
+"range": [
+76,
+80
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "AIWHs7Udb7SFc1hO",
+"type": "text",
+"text": "2-12 giant crabs",
+"description": "2-12 giant crabs",
+"range": [
+81,
+90
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "BC1pLfXQvglW9Dbd",
+"type": "text",
+"text": "2-12 jackals",
+"description": "2-12 jackals",
+"range": [
+91,
+95
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "2m2k7SjxRasgmWCq",
+"type": "text",
+"text": "1-3 giant scorpions",
+"description": "1-3 giant scorpions",
+"range": [
+96,
+100
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "zmWaucLsllMJJNN1",
+"name": "Great Ocean: At Sea (Door C)",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>At sea: 3 times a day, 1 in 12.</p>",
+"results": [
+{
+"_id": "BJkh3CmJX1Av535u",
+"type": "text",
+"text": "Trading fleet: 6-9 catamarans, 20 chaotic good pirates each",
+"description": "Trading fleet: 6-9 catamarans, 20 chaotic good pirates each",
+"range": [
+1,
+10
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "htTzdEAeXW3g5QRJ",
+"type": "text",
+"text": "20-200 buccaneers",
+"description": "20-200 buccaneers",
+"range": [
+11,
+20
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "adORim5E3LYrU2cc",
+"type": "text",
+"text": "10-100 ixitxachitl",
+"description": "10-100 ixitxachitl",
+"range": [
+21,
+30
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "JWULtDoKbBmaAdMH",
+"type": "text",
+"text": "2-20 dolphins",
+"description": "2-20 dolphins",
+"range": [
+31,
+40
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "4tZLKCBS3r4iWLMp",
+"type": "text",
+"text": "2-24 lacedons (ghouls)",
+"description": "2-24 lacedons (ghouls)",
+"range": [
+41,
+50
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "uRA5bEN4DVKOyj5e",
+"type": "text",
+"text": "2-16 kopoacinth (gargoyles)",
+"description": "2-16 kopoacinth (gargoyles)",
+"range": [
+51,
+55
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "yCjcwMS9VOTWHo2P",
+"type": "text",
+"text": "1 morkoth",
+"description": "1 morkoth",
+"range": [
+56,
+60
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "4USohvyOP0GeSQs4",
+"type": "text",
+"text": "1-12 whales",
+"description": "1-12 whales",
+"range": [
+61,
+70
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "OGVTwho8gxVNNKNv",
+"type": "text",
+"text": "10-40 sahuagin",
+"description": "10-40 sahuagin",
+"range": [
+71,
+75
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "92VgQfAZm04BHqe5",
+"type": "text",
+"text": "1 giant octopus",
+"description": "1 giant octopus",
+"range": [
+76,
+80
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "YTes5gPOlrIRWRrR",
+"type": "text",
+"text": "20-200 locathah",
+"description": "20-200 locathah",
+"range": [
+81,
+90
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "KDOKXKUxx0nw9DK8",
+"type": "text",
+"text": "11-20 lamprey eels",
+"description": "11-20 lamprey eels",
+"range": [
+91,
+95
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "d09EpTlf2omnuLxQ",
+"type": "text",
+"text": "1 sea hag",
+"description": "1 sea hag",
+"range": [
+96,
+98
+],
+"weight": 3,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "R6qZEbXg2psMrwaL",
+"type": "text",
+"text": "1 dragon turtle",
+"description": "1 dragon turtle",
+"range": [
+99,
+100
+],
+"weight": 2,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "tlFFJ6R3MFwClETU",
+"name": "Black Fen: Day (Door D)",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>By day: every 3 hours, 1 in 6. Cavemen: AC 7, MV 12&quot;, HD 2, 1 attack by weapon.</p>",
+"results": [
+{
+"_id": "R2ahrsDhe6Bvg6eQ",
+"type": "text",
+"text": "1-2 black dragons",
+"description": "1-2 black dragons",
+"range": [
+1,
+10
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ix5vesEGIyK44txM",
+"type": "text",
+"text": "1-2 ropers",
+"description": "1-2 ropers",
+"range": [
+11,
+17
+],
+"weight": 7,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "plc0SGwimLVsNDlD",
+"type": "text",
+"text": "1 catoblepas",
+"description": "1 catoblepas",
+"range": [
+18,
+21
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Lw5sfn9VKkN1I0n8",
+"type": "text",
+"text": "2-12 crocodiles",
+"description": "2-12 crocodiles",
+"range": [
+22,
+35
+],
+"weight": 14,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "8pTRvihdDdGdQ5C2",
+"type": "text",
+"text": "1-4 giant crocodiles",
+"description": "1-4 giant crocodiles",
+"range": [
+36,
+40
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "H0BYWR2SIR05G2Vb",
+"type": "text",
+"text": "20-80 gnolls",
+"description": "20-80 gnolls",
+"range": [
+41,
+45
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "hop7d5wRRGhTdxcU",
+"type": "text",
+"text": "1-3 harpies",
+"description": "1-3 harpies",
+"range": [
+46,
+50
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "VqtVCsRcESwcqqGm",
+"type": "text",
+"text": "3-18 giant leeches",
+"description": "3-18 giant leeches",
+"range": [
+51,
+60
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "UAC4srrrBKOJo5CL",
+"type": "text",
+"text": "1-6 giant lizards",
+"description": "1-6 giant lizards",
+"range": [
+61,
+77
+],
+"weight": 17,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "kWFolZCrQPWg52hD",
+"type": "text",
+"text": "1-2 shambling mounds",
+"description": "1-2 shambling mounds",
+"range": [
+78,
+81
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "V2WTD5cyQq3EymHk",
+"type": "text",
+"text": "2-8 giant toads",
+"description": "2-8 giant toads",
+"range": [
+82,
+90
+],
+"weight": 9,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "LuamNH6bJl0MHhDS",
+"type": "text",
+"text": "1-8 trolls",
+"description": "1-8 trolls",
+"range": [
+91,
+95
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "s67KlQQvPbOg1l4K",
+"type": "text",
+"text": "2-20 cavemen",
+"description": "2-20 cavemen",
+"range": [
+96,
+100
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "xv7BWhdf88xo2WWJ",
+"name": "Black Fen: Night (Door D)",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>By night: every hour, 1 in 8.</p>",
+"results": [
+{
+"_id": "N7salJ9qdd0ygKXv",
+"type": "text",
+"text": "Black dragon (number not legible in this copy; the day table gives 1-2)",
+"description": "Black dragon (number not legible in this copy; the day table gives 1-2)",
+"range": [
+1,
+5
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "zlg05BtLnEn82yph",
+"type": "text",
+"text": "1-2 ropers",
+"description": "1-2 ropers",
+"range": [
+6,
+15
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "75zPnxlh0KrjsKC6",
+"type": "text",
+"text": "1 groaning spirit",
+"description": "1 groaning spirit",
+"range": [
+16,
+25
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "OV3GPKrtvyHdKFQy",
+"type": "text",
+"text": "2-12 stirges",
+"description": "2-12 stirges",
+"range": [
+26,
+40
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ldcJ1648ub7YvFbl",
+"type": "text",
+"text": "1-3 will-o-wisps",
+"description": "1-3 will-o-wisps",
+"range": [
+41,
+50
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "PKZNAFIoeWoQgoGQ",
+"type": "text",
+"text": "10-60 gnolls",
+"description": "10-60 gnolls",
+"range": [
+51,
+60
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "IRfJm627xUx4IMPE",
+"type": "text",
+"text": "3-18 giant leeches",
+"description": "3-18 giant leeches",
+"range": [
+61,
+75
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Hrvn3a3g8SuOGNpI",
+"type": "text",
+"text": "1-2 shambling mounds",
+"description": "1-2 shambling mounds",
+"range": [
+76,
+80
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "qUMU6EN4gsFOF8DO",
+"type": "text",
+"text": "1-8 giant toads",
+"description": "1-8 giant toads",
+"range": [
+81,
+85
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ASn18o8XJkApKxvk",
+"type": "text",
+"text": "1-8 trolls",
+"description": "1-8 trolls",
+"range": [
+86,
+95
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "SZRTXJMOzRB3op9Z",
+"type": "text",
+"text": "10-30 cavemen",
+"description": "10-30 cavemen",
+"range": [
+96,
+100
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "YZJdoWhOqPO8JokZ",
+"name": "Labyrinth of Arachne (Door E)",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Each turn in the tunnels: 1 in 8.</p>",
+"results": [
+{
+"_id": "VIvhzKnDVwVCpfcE",
+"type": "text",
+"text": "1-6 giant spiders",
+"description": "1-6 giant spiders",
+"range": [
+1,
+10
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "kKsqUJljDYOl22ia",
+"type": "text",
+"text": "1-12 huge spiders",
+"description": "1-12 huge spiders",
+"range": [
+11,
+42
+],
+"weight": 32,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "OKb2PuTWU5gLvZt4",
+"type": "text",
+"text": "3-30 large spiders",
+"description": "3-30 large spiders",
+"range": [
+43,
+74
+],
+"weight": 32,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "hZYx7xRr205E4HHU",
+"type": "text",
+"text": "1-3 phase spiders",
+"description": "1-3 phase spiders",
+"range": [
+75,
+79
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "h5NHIZOd2Bs4YCcY",
+"type": "text",
+"text": "3-12 survivors (see the composition page)",
+"description": "3-12 survivors (see the composition page)",
+"range": [
+80,
+95
+],
+"weight": 16,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "B7zP1LHhvOUcxP4g",
+"type": "text",
+"text": "1-6 fugitives (see the composition page)",
+"description": "1-6 fugitives (see the composition page)",
+"range": [
+96,
+100
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "69dKMB0bkrZmm1AW",
+"name": "Maldev Wilderness (Door F)",
+"formula": "1d10",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Away from the pass: one encounter automatically every three days.</p>",
+"results": [
+{
+"_id": "FP2AgBmqBng99i4n",
+"type": "text",
+"text": "Lolth&#x27;s army unit: 100-300 gnolls, bugbears, ogres, trolls and so on",
+"description": "Lolth&#x27;s army unit: 100-300 gnolls, bugbears, ogres, trolls and so on",
+"range": [
+1,
+8
+],
+"weight": 8,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "lqikI1N3yRIphlSp",
+"type": "text",
+"text": "2-20 dwarf refugees",
+"description": "2-20 dwarf refugees",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "5X1wAPVeDR2qnGtY",
+"type": "text",
+"text": "3-30 human refugees",
+"description": "3-30 human refugees",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "9NSaE2JqbcTWACTh",
+"name": "Nightworld (Door G)",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Lands around the castle: every 3 hours, 1 in 8.</p>",
+"results": [
+{
+"_id": "ZzIcehcuUFCmSC7P",
+"type": "text",
+"text": "1-10 ghouls",
+"description": "1-10 ghouls",
+"range": [
+1,
+15
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "xZieSJNwoVfc2nzB",
+"type": "text",
+"text": "1-6 ghasts",
+"description": "1-6 ghasts",
+"range": [
+16,
+30
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Avgh8eSNdwLJtAsO",
+"type": "text",
+"text": "1-4 harpies",
+"description": "1-4 harpies",
+"range": [
+31,
+35
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "reWqmMCcLs0muMm0",
+"type": "text",
+"text": "2-8 jackalweres",
+"description": "2-8 jackalweres",
+"range": [
+36,
+43
+],
+"weight": 8,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "TbaVS1n2hplo1x38",
+"type": "text",
+"text": "1-4 werewolves",
+"description": "1-4 werewolves",
+"range": [
+44,
+50
+],
+"weight": 7,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "DGIYvH5bAIoGRulw",
+"type": "text",
+"text": "1-8 trolls",
+"description": "1-8 trolls",
+"range": [
+51,
+55
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "uvY4IU4Q6GyCxGNp",
+"type": "text",
+"text": "10-60 merchants",
+"description": "10-60 merchants",
+"range": [
+56,
+70
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "BTfDo6j4hgD2XR1Q",
+"type": "text",
+"text": "20-40 bandits",
+"description": "20-40 bandits",
+"range": [
+71,
+80
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "SY42QGl4DKg95hnR",
+"type": "text",
+"text": "10-60 peasants",
+"description": "10-60 peasants",
+"range": [
+81,
+95
+],
+"weight": 15,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "jvoAoq7VSKCfFx6H",
+"type": "text",
+"text": "Vlad Tolenkov",
+"description": "Vlad Tolenkov",
+"range": [
+96,
+100
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "KC0yFZs4AruLAGnF",
+"name": "Lolth's Palace Encounters",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>1 in 6 each hour (each turn when the party is treated as intruders).</p>",
+"results": [
+{
+"_id": "mNhVnLUngmZxPTyQ",
+"type": "text",
+"text": "2-8 manes",
+"description": "2-8 manes",
+"range": [
+1,
+8
+],
+"weight": 8,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "iYMZJDWV9bxyyvI6",
+"type": "text",
+"text": "1-4 quasits",
+"description": "1-4 quasits",
+"range": [
+9,
+12
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "uHBQTMOHlZp4l9Cc",
+"type": "text",
+"text": "Random change (roll on the Random Change table)",
+"description": "Random change (roll on the Random Change table)",
+"range": [
+13,
+20
+],
+"weight": 8,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "xCsP833MlZupQGcC",
+"name": "Random Change",
+"formula": "1d20",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Small changes as the ship&#x27;s Chaos slips Lolth&#x27;s control. Never weapons, major equipment or magic items; nothing useful appears.</p>",
+"results": [
+{
+"_id": "7E6wt05siZ4Z4JCE",
+"type": "text",
+"text": "A personal item vanishes (handkerchief, sock, comb and so on)",
+"description": "A personal item vanishes (handkerchief, sock, comb and so on)",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "QConFFtR9nMjicrI",
+"type": "text",
+"text": "A miniature rain cloud with lightning and thunder (no damage; just wet for 2-8 rounds)",
+"description": "A miniature rain cloud with lightning and thunder (no damage; just wet for 2-8 rounds)",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "vNpW6itGdSVO3KXZ",
+"type": "text",
+"text": "A gust of wind",
+"description": "A gust of wind",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "TGTZaX3Go5dOPgTC",
+"type": "text",
+"text": "An unusual smell (roses, tobacco, garlic)",
+"description": "An unusual smell (roses, tobacco, garlic)",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Ts8zA91PjM6BuE1N",
+"type": "text",
+"text": "Statue of a small animal (squirrel, frog, monkey); seems to come alive when picked up and, if spoken to, demands food; fed anything, it vanishes",
+"description": "Statue of a small animal (squirrel, frog, monkey); seems to come alive when picked up and, if spoken to, demands food; fed anything, it vanishes",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "NM6wfUmOK8sHC8kh",
+"type": "text",
+"text": "Seashells that scurry about any flat surface but break when touched",
+"description": "Seashells that scurry about any flat surface but break when touched",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "CDVpODOk56WANshA",
+"type": "text",
+"text": "A musical instrument",
+"description": "A musical instrument",
+"range": [
+7,
+7
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "c1qqO4W73HVRFcnW",
+"type": "text",
+"text": "A very grumpy 2-foot toadstool that argues if spoken to or approached",
+"description": "A very grumpy 2-foot toadstool that argues if spoken to or approached",
+"range": [
+8,
+8
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ftXK76HqlMsyfk54",
+"type": "text",
+"text": "A laundry basket full of assorted underwear that glows in the dark",
+"description": "A laundry basket full of assorted underwear that glows in the dark",
+"range": [
+9,
+9
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "yKR6479XA8bfudby",
+"type": "text",
+"text": "Icicles appear in an otherwise warm room",
+"description": "Icicles appear in an otherwise warm room",
+"range": [
+10,
+10
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "iLmAwd1uXxXdPZno",
+"type": "text",
+"text": "Miniature fireworks go off for 1-6 rounds (no damage)",
+"description": "Miniature fireworks go off for 1-6 rounds (no damage)",
+"range": [
+11,
+11
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "AUJMdNf6r1WFqwKU",
+"type": "text",
+"text": "Dozens of tiny parachutes appear in mid-air and drift to the floor",
+"description": "Dozens of tiny parachutes appear in mid-air and drift to the floor",
+"range": [
+12,
+12
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "2xSdQlM78fyE2EUv",
+"type": "text",
+"text": "Several dark medium rocks with faint voices; held to the ear they say &#x27;Put me down!&#x27;; broken, they are hollow and the tiny voices call for help for 1-3 rounds",
+"description": "Several dark medium rocks with faint voices; held to the ear they say &#x27;Put me down!&#x27;; broken, they are hollow and the tiny voices call for help for 1-3 rounds",
+"range": [
+13,
+13
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "mRvnZQM1K59qf8Gy",
+"type": "text",
+"text": "A ball of string comes unrolling down a passage and vanishes when out of sight",
+"description": "A ball of string comes unrolling down a passage and vanishes when out of sight",
+"range": [
+14,
+14
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "zyRz7IhoUJvfmFXy",
+"type": "text",
+"text": "Some ordinary metal items (lanterns and the like) change metal: tin to brass, brass to bronze, bronze to lead and so on; armor and weapons unaffected",
+"description": "Some ordinary metal items (lanterns and the like) change metal: tin to brass, brass to bronze, bronze to lead and so on; armor and weapons unaffected",
+"range": [
+15,
+15
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "E3mmNXAWQ5MuRei1",
+"type": "text",
+"text": "Snow begins to fall, any color but black",
+"description": "Snow begins to fall, any color but black",
+"range": [
+16,
+16
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "DNc61Xe9axhaebne",
+"type": "text",
+"text": "Each character finds 1-3 wriggling goldfish in his clothes; touched, they turn to glass",
+"description": "Each character finds 1-3 wriggling goldfish in his clothes; touched, they turn to glass",
+"range": [
+17,
+17
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "hJsXiQWO0PYCST7m",
+"type": "text",
+"text": "The knob on a false door starts questioning the party (&#x27;Where do you think you&#x27;re going?&#x27;, &#x27;How did you get in here?&#x27;, &#x27;What are your names?&#x27;); try to turn it and the whole door vanishes",
+"description": "The knob on a false door starts questioning the party (&#x27;Where do you think you&#x27;re going?&#x27;, &#x27;How did you get in here?&#x27;, &#x27;What are your names?&#x27;); try to turn it and the whole door vanishes",
+"range": [
+18,
+18
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "TAFhb1DTXUNWLnFw",
+"type": "text",
+"text": "Shelves of delicate crystal goblets appear behind the party and the goblets start falling off to shatter",
+"description": "Shelves of delicate crystal goblets appear behind the party and the goblets start falling off to shatter",
+"range": [
+19,
+19
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "Mn8vKMmt3kMf9lR5",
+"type": "text",
+"text": "A rainbow appears, glowing brightly even in the darkest room",
+"description": "A rainbow appears, glowing brightly even in the darkest room",
+"range": [
+20,
+20
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "88vBQcgZ19LX4qit",
+"name": "Bridge Controls",
+"formula": "1d100",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Deck D room 29. Any result but &#x27;nothing&#x27; brings 1-4 salamanders in 1-3 turns.</p>",
+"results": [
+{
+"_id": "6Tl9YIJF4YYL4TYu",
+"type": "text",
+"text": "Nothing happens",
+"description": "Nothing happens",
+"range": [
+1,
+75
+],
+"weight": 75,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ykv8CEazkBp5Lpbd",
+"type": "text",
+"text": "Sparks fly, grinding noises",
+"description": "Sparks fly, grinding noises",
+"range": [
+76,
+85
+],
+"weight": 10,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ObZnZHMYuexor8C5",
+"type": "text",
+"text": "The whole ship lurches, then rights itself",
+"description": "The whole ship lurches, then rights itself",
+"range": [
+86,
+90
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "QoYbtHL4JOlIQlZm",
+"type": "text",
+"text": "The ship walks forward 10 feet",
+"description": "The ship walks forward 10 feet",
+"range": [
+91,
+95
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "fV6kpm20sCSsM8je",
+"type": "text",
+"text": "Explosion: 3-30 damage (no save) to all within 10 feet of the console",
+"description": "Explosion: 3-30 damage (no save) to all within 10 feet of the console",
+"range": [
+96,
+100
+],
+"weight": 5,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "Ku55cCUMjhDTeb1L",
+"name": "Mandible Controls",
+"formula": "1d6",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Deck F room 37. Three salamanders from room 38 arrive in 1-3 rounds.</p>",
+"results": [
+{
+"_id": "86S7YeRp2NHriLrV",
+"type": "text",
+"text": "Four dials swing into the red and alarm bells ring",
+"description": "Four dials swing into the red and alarm bells ring",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "z3NGVS2TtStA4DMo",
+"type": "text",
+"text": "Heavy rumbling through the floor",
+"description": "Heavy rumbling through the floor",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "sbucobuezuV4Q6nY",
+"type": "text",
+"text": "A hidden whistle shrieks",
+"description": "A hidden whistle shrieks",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "tjhgnpCRUejA2YF9",
+"type": "text",
+"text": "A crashing, crushing noise heard and felt through the floor",
+"description": "A crashing, crushing noise heard and felt through the floor",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "8Bdvfyi8hCosxcLL",
+"type": "text",
+"text": "A squeal of metal; levers move by themselves",
+"description": "A squeal of metal; levers move by themselves",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "iF5pdz5UxB09udNU",
+"type": "text",
+"text": "All dials jump to the red; steam sprays from boiler and turbine, 2-20 damage (no save) to those in the spray (3 in 6 each)",
+"description": "All dials jump to the red; steam sprays from boiler and turbine, 2-20 damage (no save) to those in the spray (3 in 6 each)",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+}
+]
+},
+{
+"_id": "UNr3tBjnMA1AmNs5",
+"name": "Engine Controls",
+"formula": "1d10",
+"replacement": true,
+"displayRoll": true,
+"folder": "Q1",
+"description": "<p>Deck G room 38. A result affecting the whole ship brings Lolth and her guards in 1 turn.</p>",
+"results": [
+{
+"_id": "YWAfUr288T7uKEiN",
+"type": "text",
+"text": "Explosion in the boiler room rocks the whole ship",
+"description": "Explosion in the boiler room rocks the whole ship",
+"range": [
+1,
+1
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "FWvenhtt9vmMaSyx",
+"type": "text",
+"text": "Call from the bridge demanding to know what is wrong",
+"description": "Call from the bridge demanding to know what is wrong",
+"range": [
+2,
+2
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "pejKIXzIDNXtE305",
+"type": "text",
+"text": "Burst of steam in the control room: save vs. breath weapon at -4, 6-36 damage",
+"description": "Burst of steam in the control room: save vs. breath weapon at -4, 6-36 damage",
+"range": [
+3,
+3
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "vQ3iPuNE07oPidmA",
+"type": "text",
+"text": "The ship twitches violently",
+"description": "The ship twitches violently",
+"range": [
+4,
+4
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "vVcniaMnEXeZTTuU",
+"type": "text",
+"text": "Lights go out all over the ship",
+"description": "Lights go out all over the ship",
+"range": [
+5,
+5
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "ORxlFtnHgDbEPrE4",
+"type": "text",
+"text": "All machinery slows and stops for 2-5 rounds",
+"description": "All machinery slows and stops for 2-5 rounds",
+"range": [
+6,
+6
+],
+"weight": 1,
+"img": "icons/svg/d20-black.svg"
+},
+{
+"_id": "FMIlVQ4MHyJ59KdN",
+"type": "text",
+"text": "Nothing happens",
+"description": "Nothing happens",
+"range": [
+7,
+10
+],
+"weight": 4,
+"img": "icons/svg/d20-black.svg"
+}
+]
+}
+]

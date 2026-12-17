@@ -1,0 +1,283 @@
+[
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Lolth&#x27;s &#x27;gift&#x27;: a platinum egg about the size of an ostrich egg (5 inches long, 3 wide), weighing about 60 gp, with no seams, hinges or other sign of opening. Force cannot open it, though it can be dented.</li><li>Only remove curse opens it. The caster becomes cursed (saving throw applies) to enter the astral gate to Lolth&#x27;s plane by running through the amber pool and its image of Lolth and then through the mural; the cursed character tries to keep the Egg, attacking or bribing with its contents if stopped.</li><li>Inside: an iron Pyramid, a silver Sphere, an eight-pointed bronze Star and a pale blue crystal Cube, all radiating magic: the teleport keys of the Web. If the Egg is still closed when a key is needed, the Egg itself hums.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, the Great Fane; carried into the Web</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Platinum Egg",
+"_id": "Uctj3OctTLr25vAu",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Key from the Egg. When all the demons of the first teleport room (4) are dead, it hums softly and glows, and the party with gear and dead is teleported to Web level 2 at point A. Without it (or the Egg) nothing happens.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, Web level 1, room 4</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Iron Pyramid",
+"_id": "wuFEXtMOIvWb5bgo",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Key from the Egg. When all the demons of the second teleport room (8) are dead, it glows and hums; the room fades and the party, living and dead, with equipment, is on Web level 3 at point B.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, Web level 2, room 8</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Silver Sphere",
+"_id": "KxOuoIjKsvZ2RQI6",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Eight-pointed key from the Egg. When the demons of the third teleport room (12) are dead, it glows brightly and hums; the walls fade and the party, living and dead, with equipment, is on Web level 4 at point C.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, Web level 3, room 12</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Bronze Star",
+"_id": "I5p8mocAHrJDTaA4",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Pale blue crystal key from the Egg. Placed in the cube-shaped hollow of the left bronze door at I, it hums and glows for about a round and the doors open by themselves onto the plain of the spider ship. Merely holding the Egg does nothing; the Cube must be placed in the door. Knock, disintegrate or passwall also open the doors; no strength can force them.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, Web level 4, door I</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Blue Crystal Cube",
+"_id": "y84UQ0htSmoQiJWn",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>4 charges. Each charge acts as a scroll of protection from werewolves for one turn.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, Web level 1, room 2 (Trose)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Amulet of Protection from Werewolves",
+"_id": "ykOYWIUmETPauPs5",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>20 charges. Each charge automatically counts as a successful saving throw against any kind of poison, once.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, Web level 2, room 6 (Erelda)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Ring of Anti-Venom",
+"_id": "cMzSwCZ45KOZ3pR1",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Special drow armor: +2 on the drow of the Black Chamber (room 6), +4 on the Lieutenants of Lolth (room 10). It fits only an elf.</li><li>Drow armor and weapons draw their power from this plane, so the Abyss&#x27;s two-plus penalty does not touch them; but this armor becomes non-magical if taken out of the Abyss.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, Web levels 2 and 3 (rooms 6 and 10)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Drow Armor of the Abyss",
+"_id": "VdS9OktxiI5voOsP",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>When the door opens, one of those who opened it (roll randomly) automatically looks into it, and that character&#x27;s exact opposite steps out and attacks: left-handed for right, evil for good, chaotic for lawful.</li><li>The opposite carries copies of everything the original has, magic items included, which vanish when it dies. Anything the mirror creates lasts 2 turns, then vanishes with all it carries if not slain first. The ogres of the room take the opposite as their leader and never look into the mirror.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, Web level 2, room 7</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Mirror of Opposition",
+"_id": "vhLbPiQxfdbjRIsN",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A 10-foot spear that discharges negative force: 3-12 damage on a hit in addition to normal weapon damage, and the target loses 1-4 life energy levels unless it saves vs. poison.</li><li>6 charges; each hit uses one whether or not the save succeeds.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, Web level 3, room 10 (Ardulace, Lirdnolu)</p>",
+"rolls": [
+{
+"label": "Negative force damage",
+"kind": "dmg",
+"formula": "3d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+},
+{
+"label": "Levels drained (failed save)",
+"kind": "other",
+"formula": "1d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Death Lance",
+"_id": "hIM1MiR6yMMeLmDQ",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>A pendant set with three small balls. Trinax advises throwing one at Lolth but does not know exactly how it works.</li><li>When a ball comes within 5 feet of an illusion or a magically trapped item or area, it bursts in a brilliant shower of sparks, with a 50% chance to dispel whatever set it off. Each ball works once; a thrown ball breaks and cannot be reused even if it does not discharge.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, Web level 4, door H (Trinax)</p>",
+"rolls": [],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Pendant of Truth",
+"_id": "iRlpxQwukhAvPNvW",
+"folder": "Items"
+},
+{
+"type": "magic",
+"img": "icons/svg/item-bag.svg",
+"system": {
+"source": "Q1",
+"xp": "",
+"gpValue": "",
+"category": "misc",
+"usable": "",
+"description": "<ul><li>Four tall mirrors on the back wall of the Hall of Mirrors, each a gate to another plane. With no plane in mind, the traveler goes to his home plane; picturing a familiar (visited) plane makes that the destination.</li><li>One charge per creature. The mirror Lolth flees through has 1 charge (and shatters as she passes); the others have 2-8 each. A mirror crumbles to worthlessness when its last charge is used or if anyone tries to take it off the wall. Only a wish can find where the last traveler went.</li></ul><p class=\"item-ref\">Q1 Queen of the Demonweb Pits, Spider ship deck E, room 34</p>",
+"rolls": [
+{
+"label": "Charges (each other mirror)",
+"kind": "other",
+"formula": "2d4",
+"save": "",
+"each": "",
+"fn": "",
+"charges": 0,
+"note": "",
+"mode": "",
+"x": "",
+"choices": [],
+"table": {
+"formula": "",
+"rows": []
+}
+}
+],
+"quantity": 1,
+"weight": 0,
+"weightSource": "unspecified"
+},
+"name": "Mirror Gates of the Hall",
+"_id": "LcFSzJIxgCeqGU3P",
+"folder": "Items"
+}
+]
